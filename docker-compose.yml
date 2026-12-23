@@ -1,0 +1,7 @@
+services:
+  reddit-preview:
+    build: .
+    container_name: reddit-preview
+    ports:
+      - "8088:80"
+    restart: unless-stopped

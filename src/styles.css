@@ -1,0 +1,881 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #e9eaf0;
+  background: #111318;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400
+}
+
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: radial-gradient(ellipse at 50% -20%, #252a35 0%, #111318 48%);
+  min-height: 100vh
+}
+
+.brand {
+
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit
+}
+
+button {
+  cursor: pointer
+}
+
+.app-shell {
+  min-height: 100vh
+}
+
+.topbar {
+  height: 68px;
+  border-bottom: 1px solid #292d36;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 max(28px, calc((100vw - 1440px)/2));
+  background: #111318d9
+}
+
+.brand {
+  display: block;
+     height: 100%;
+	     padding: 20px 20px 20px 0;
+
+max-height: 100%;
+position: relative;
+}
+
+.brand-img {
+	     height: 100%;
+		 max-height: 100%;
+
+}
+
+.brand-mark {
+  width: 27px;
+  height: 27px;
+  border-radius: 9px;
+  background: #ff563d;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: 800
+}
+
+.brand-light {
+  font-weight: 500;
+  color: #a4a8b3
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px
+}
+
+.local-label {
+  font: 11px ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: #a3a8b4;
+  letter-spacing: .02em
+}
+
+.local-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #67c79a;
+  border-radius: 50%;
+  margin: 0 7px 1px 0
+}
+
+.quiet-button,
+.format-toggle {
+  background: none;
+  border: 0;
+  color: #aeb4c1;
+  font-size: 12px
+}
+
+.quiet-button:hover,
+.format-toggle:hover {
+  color: #fff
+}
+
+.main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 46px 28px 26px
+}
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 30px
+}
+
+.eyebrow,
+.field-label,
+.footer {
+  font: 10px ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .12em;
+  color: #858c9a
+}
+
+.eyebrow {
+  color: #ff806c;
+  margin: 0 0 10px
+}
+
+.intro h1 {
+  font-size: clamp(27px, 3vw, 39px);
+  letter-spacing: -1.7px;
+  margin: 0;
+  font-weight: 700
+}
+
+.subhead {
+  color: #9da3b0;
+  margin: 9px 0 0;
+  font-size: 14px
+}
+
+.intro-note {
+  font-size: 11px;
+  color: #a1a7b3;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding-bottom: 4px
+}
+
+.spark {
+  color: #ff806c;
+  font-size: 18px
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(390px, .88fr) minmax(480px, 1.12fr);
+  gap: 20px;
+  align-items: start
+}
+
+.panel {
+  background: #191c23;
+  border: 1px solid #303540;
+  border-radius: 13px
+}
+
+.editor-panel {
+  padding: 23px 24px 20px
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px
+}
+
+.panel-heading>div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 11px
+}
+
+.step {
+  font: 10px ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: #ff806c;
+  border: 1px solid #60382f;
+  border-radius: 5px;
+  padding: 4px 5px
+}
+
+.panel-heading h2 {
+  font-size: 15px;
+  margin: 0;
+  font-weight: 700
+}
+
+.autosave {
+  font: 10px ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: #78cba1
+}
+
+.field-label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 9px;
+  color: #a0a6b2
+}
+
+.count {
+  float: right;
+  color: #737b89;
+  letter-spacing: 0
+}
+
+.count.over {
+  color: #ff806c
+}
+
+.optional {
+  color: #737b89;
+  font-size: 9px;
+  margin-left: 5px
+}
+
+.subreddit-input,
+.text-input,
+.two-fields select,
+textarea {
+  width: 100%;
+  border: 1px solid #363c48;
+  background: #11141a;
+  color: #e8eaf0;
+  border-radius: 7px;
+  outline: none
+}
+
+.subreddit-input {
+  display: flex;
+  align-items: center;
+  padding: 0 11px;
+  height: 40px;
+  color: #ff806c;
+  font-size: 13px
+}
+
+.subreddit-input input {
+  border: 0;
+  background: none;
+  outline: 0;
+  color: #e8eaf0;
+  width: 100%;
+  padding: 0 0 0 2px
+}
+
+.text-input {
+  height: 40px;
+  padding: 0 11px;
+  font-size: 12px
+}
+
+.title-input {
+  font-size: 13px
+}
+
+.subreddit-input:focus-within,
+.text-input:focus,
+textarea:focus,
+select:focus {
+  border-color: #ff806c;
+  box-shadow: 0 0 0 2px #ff806c20
+}
+
+.label-row,
+.two-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px
+}
+
+.label-row .field-label {
+  margin-bottom: 8px
+}
+
+.two-fields select {
+  height: 40px;
+  padding: 0 10px;
+  font-size: 12px
+}
+
+.body-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2px
+}
+
+.body-label-row .field-label {
+  margin-bottom: 8px
+}
+
+.format-toggle {
+  font-size: 10px;
+  padding: 0 0 5px
+}
+
+.format-tips {
+  border: 1px solid #343a45;
+  background: #20242d;
+  border-radius: 6px;
+  padding: 9px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 10px;
+  color: #aeb4c0
+}
+
+.format-tips span {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: #d0d3da
+}
+
+textarea {
+  display: block;
+  min-height: 235px;
+  resize: vertical;
+  padding: 13px;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #dfe2e9
+}
+
+.editor-footer {
+  display: flex;
+  justify-content: space-between;
+  color: #737b89;
+  font: 9px ui-monospace, SFMono-Regular, Consolas, monospace;
+  margin-top: 7px
+}
+
+.editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 17px
+}
+
+.primary-button {
+  border: 0;
+  background: #ff563d;
+  color: #fff;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 11px 16px;
+  border-radius: 7px
+}
+
+.primary-button:hover {
+  background: #ff6b55
+}
+
+.privacy-note {
+  font-size: 10px;
+  color: #777f8c
+}
+
+.preview-panel {
+  min-width: 0
+}
+
+.preview-heading {
+  margin: 2px 0 16px;
+  padding: 0 2px
+}
+
+.mode-switch {
+  display: flex;
+  padding: 3px;
+  background: #1a1d24;
+  border: 1px solid #303540;
+  border-radius: 8px;
+  gap: 2px
+}
+
+.mode-switch button {
+  border: 0;
+  background: transparent;
+  color: #9299a7;
+  border-radius: 5px;
+  padding: 7px 10px;
+  font-size: 10px
+}
+
+.mode-switch button.active {
+  background: #353b47;
+  color: #f6f6f8;
+  box-shadow: 0 1px 3px #0005
+}
+
+.preview-stage {
+  min-height: 500px;
+  border: 1px solid #303540;
+  border-radius: 13px;
+  background: #0e1015;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden
+}
+
+.reddit-post {
+  width: 100%;
+  max-width: 690px;
+  background: #1b1d24;
+  border: 1px solid #343944;
+  border-radius: 12px;
+  color: #e6e7eb;
+  padding: 15px 16px 12px;
+  box-shadow: 0 8px 25px #0002
+}
+
+.post-topline {
+  display: flex;
+  align-items: center;
+  gap: 9px
+}
+
+.subreddit-avatar {
+  width: 29px;
+  height: 29px;
+  background: #ff563d;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 12px;
+  font-weight: 800
+}
+
+.post-community {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0
+}
+
+.post-community b {
+  font-size: 11px
+}
+
+.post-community span {
+  font-size: 9px;
+  color: #9299a6
+}
+
+.join-button {
+  margin-left: auto;
+  border: 0;
+  border-radius: 20px;
+  background: #d7e4ff;
+  color: #202a3a;
+  padding: 6px 13px;
+  font-size: 10px;
+  font-weight: 700
+}
+
+.more-button {
+  background: none;
+  border: 0;
+  color: #a6adba;
+  letter-spacing: 2px
+}
+
+.post-main {
+  padding: 13px 1px 8px
+}
+
+.post-title {
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -.3px;
+  overflow-wrap: anywhere
+}
+
+.post-flair {
+  display: inline-block;
+  background: #343b48;
+  color: #c6d5f0;
+  border-radius: 4px;
+  padding: 3px 7px;
+  font-size: 9px;
+  margin-top: 8px
+}
+
+.post-body {
+  font-size: 12px;
+  line-height: 1.65;
+  color: #d5d8df;
+  margin-top: 11px;
+  overflow-wrap: anywhere
+}
+
+.post-body p {
+  margin: 0 0 10px
+}
+
+.post-body p:last-child {
+  margin-bottom: 0
+}
+
+.post-body ul,
+.post-body ol {
+  padding-left: 21px
+}
+
+.post-body blockquote {
+  border-left: 3px solid #697487;
+  margin: 10px 0;
+  padding: 2px 0 2px 12px;
+  color: #aeb5c2
+}
+
+.post-body a {
+  color: #8bb8ff;
+  text-decoration: none
+}
+
+.post-body code {
+  background: #303541;
+  border-radius: 3px;
+  padding: 2px 4px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 10px
+}
+
+.post-body pre {
+  background: #11141a;
+  padding: 10px;
+  border-radius: 6px;
+  overflow: auto
+}
+
+.post-actions {
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #303540;
+  padding-top: 10px
+}
+
+.vote-pill,
+.action-pill {
+  height: 31px;
+  border-radius: 18px;
+  background: #292e38;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 11px;
+  color: #c6cad2;
+  font-size: 10px
+}
+
+.vote-pill span {
+  font-size: 15px;
+  color: #c5cbd5
+}
+
+.vote-pill b {
+  font-size: 10px
+}
+
+.action-pill span {
+  font-size: 13px
+}
+
+.link-preview {
+  margin-top: 12px;
+  border: 1px solid #3a414d;
+  background: #242832;
+  border-radius: 7px;
+  padding: 12px;
+  color: #9bbcff;
+  font-size: 10px;
+  overflow-wrap: anywhere
+}
+
+.link-icon {
+  margin-right: 8px
+}
+
+.media-frame {
+  margin-top: 12px;
+  max-height: 340px;
+  background: #11141a;
+  border-radius: 8px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  position: relative
+}
+
+.media-frame img {
+  max-width: 100%;
+  max-height: 340px;
+  object-fit: contain
+}
+
+.media-error-text {
+  display: none;
+  color: #b4bbc8;
+  padding: 25px;
+  font-size: 11px
+}
+
+.media-frame.media-error .media-error-text {
+  display: block
+}
+
+.media-placeholder {
+  margin-top: 12px;
+  border: 1px dashed #49515e;
+  border-radius: 8px;
+  min-height: 110px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 18px;
+  color: #9ba3b0;
+  font-size: 11px;
+  overflow-wrap: anywhere
+}
+
+.preview-disclaimer {
+  font-size: 10px;
+  color: #777f8d;
+  margin: 11px 3px;
+  line-height: 1.5
+}
+
+.preview-disclaimer span {
+  color: #ff806c;
+  margin-right: 5px
+}
+
+.mode-mobile {
+  padding: 17px 8px;
+  min-height: 520px
+}
+
+.mode-mobile .reddit-post {
+  max-width: 375px;
+  border-radius: 5px;
+  padding: 13px 12px 10px
+}
+
+.mode-mobile .post-title {
+  font-size: 16px
+}
+
+.mode-mobile .post-body {
+  font-size: 12px
+}
+
+.mode-mobile .post-actions {
+  gap: 5px
+}
+
+.mode-mobile .vote-pill,
+.mode-mobile .action-pill {
+  padding: 0 8px;
+  font-size: 9px
+}
+
+.mode-old {
+  background: #f3f3f3;
+  padding: 26px 20px;
+  min-height: 500px
+}
+
+.old-post {
+  width: 100%;
+  max-width: 690px;
+  display: flex;
+  gap: 8px;
+  color: #333;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  padding: 13px;
+  border: 1px solid #ddd
+}
+
+.old-votes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #aaa;
+  font-size: 15px
+}
+
+.old-votes b {
+  font-size: 9px
+}
+
+.old-content {
+  min-width: 0
+}
+
+.old-title {
+  font-size: 16px;
+  color: #225588;
+  font-weight: 600;
+  line-height: 1.3
+}
+
+.old-meta {
+  font-size: 10px;
+  color: #888;
+  margin: 4px 0 8px
+}
+
+.old-meta b {
+  color: #555
+}
+
+.old-flair {
+  font-size: 9px;
+  background: #e8e8e8;
+  padding: 2px 5px
+}
+
+.old-body {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 9px;
+  overflow-wrap: anywhere
+}
+
+.old-body p {
+  margin: 0 0 8px
+}
+
+.old-body a,
+.old-content a {
+  color: #225588
+}
+
+.old-actions {
+  font-size: 10px;
+  font-weight: bold;
+  color: #888;
+  margin-top: 12px
+}
+
+.mode-old .media-frame {
+  background: #eee
+}
+
+.footer {
+  border-top: 1px solid #292d36;
+  margin-top: 34px;
+  padding-top: 17px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  color: #747c89
+}
+
+.footer-dot {
+  color: #ff806c;
+  margin: 0 5px
+}
+
+@media(max-width:1000px) {
+  .workspace {
+    grid-template-columns: 1fr
+  }
+
+  .preview-stage {
+    min-height: 420px
+  }
+
+  .intro {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column
+  }
+
+  .intro-note {
+    padding: 0
+  }
+}
+
+@media(max-width:600px) {
+  .topbar {
+    padding: 0 16px;
+    height: 58px
+  }
+
+  .topbar-right {
+    gap: 10px
+  }
+
+  .local-label {
+    font-size: 9px
+  }
+
+  .quiet-button {
+    font-size: 10px
+  }
+
+  .main {
+    padding: 29px 13px 20px
+  }
+
+  .intro h1 {
+    font-size: 29px
+  }
+
+  .subhead {
+    font-size: 12px;
+    line-height: 1.5
+  }
+
+  .editor-panel {
+    padding: 18px 15px
+  }
+
+  .preview-heading {
+    align-items: flex-start;
+    gap: 12px;
+    flex-direction: column
+  }
+
+  .mode-switch {
+    width: 100%
+  }
+
+  .mode-switch button {
+    flex: 1;
+    padding: 8px 5px
+  }
+
+  .preview-stage {
+    padding: 12px;
+    min-height: 380px
+  }
+
+  .footer {
+    gap: 10px;
+    flex-direction: column;
+    line-height: 1.5
+  }
+
+  .privacy-note {
+    font-size: 9px
+  }
+
+  .editor-actions {
+    align-items: flex-start;
+    flex-direction: column
+  }
+}
